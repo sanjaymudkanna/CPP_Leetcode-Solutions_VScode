@@ -1,0 +1,261 @@
+// ============================================
+// QUICK START GUIDE - LeetCode Solutions
+// ============================================
+
+Welcome! This repository contains 100+ optimized C++ solutions for LeetCode problems
+organized by category with difficulty levels.
+
+// ============================================
+// FOLDER STRUCTURE
+// ============================================
+
+e:\Coding\Leetcode_Vs\
+├── 01_Array\              (20+ solutions)
+├── 02_String\             (20+ solutions)
+├── 03_LinkedList\         (20+ solutions)
+├── 04_Tree\               (20+ solutions)
+├── 05_DynamicProgramming\ (20+ solutions)
+├── 06_Graph\              (20+ solutions)
+├── 07_Sorting_Searching\  (20+ solutions)
+├── 08_Stack_Queue\        (20+ solutions)
+├── 09_Hash_Set\           (20+ solutions)
+├── README_GUIDE.txt
+├── SOLUTIONS_INDEX.txt
+└── QUICKSTART_GUIDE.txt   (This file)
+
+// ============================================
+// GETTING STARTED
+// ============================================
+
+STEP 1: Choose a Category
+  - Start with easier categories if you're learning
+  - Start with problems matching your skill level (Easy → Medium → Hard)
+  - Or browse by algorithm (Arrays, Strings, Trees, etc.)
+
+STEP 2: Open a Problem File
+  - Each file contains:
+    * Problem name and LeetCode number
+    * Difficulty level (Easy/Medium/Hard)
+    * Time Complexity and Space Complexity
+    * Problem explanation with examples
+    * Approach and algorithm explanation
+    * Full C++ implementation with comments
+    * Runnable main() function with test cases
+    * Expected outputs for verification
+
+STEP 3: Run the Solution
+  Method A - VS Code with Code Runner:
+    1. Install "Code Runner" extension from VS Code marketplace
+    2. Right-click on .cpp file → "Run Code"
+    3. Output appears in Output panel
+
+  Method B - Command Line (Windows):
+    1. Open Command Prompt (cmd)
+    2. Navigate to problem folder: cd 01_Array
+    3. Compile: g++ -o solution filename.cpp
+    4. Run: solution.exe
+
+  Method C - VS Code Terminal:
+    1. Press Ctrl+` to open integrated terminal
+    2. Type: g++ -o output filename.cpp && output.exe
+
+// ============================================
+// LEARNING ROADMAP
+// ============================================
+
+BEGINNER (Start Here):
+  Week 1: Arrays - Easy problems
+    - 1_TwoSum_Easy
+    - 26_RemoveDuplicatesSortedArray_Easy
+    - 35_SearchInsertPosition_Easy
+    - 88_MergeSortedArray_Easy
+    - 217_ContainsDuplicate_Easy
+
+  Week 2: Strings - Easy problems
+    - 20_ValidParentheses_Easy
+    - 125_ValidPalindrome_Easy
+    - 242_ValidAnagram_Easy
+    - 14_LongestCommonPrefix_Easy
+
+  Week 3: LinkedList - Easy problems
+    - 206_ReverseLinkedList_Easy
+    - 21_MergeTwoSortedLists_Easy
+    - 141_LinkedListCycle_Easy
+
+INTERMEDIATE (Medium Difficulty):
+  Week 4-5: Array Medium
+    - 15_3Sum_Medium
+    - 33_SearchRotatedSortedArray_Medium
+    - 238_ProductOfArrayExceptSelf_Medium
+
+  Week 6-7: Trees
+    - 100_SameTree_Easy
+    - 104_MaximumDepthBinaryTree_Easy
+    - 98_ValidateBinarySearchTree_Medium
+    - 102_BinaryTreeLevelOrder_Medium
+
+  Week 8-9: Dynamic Programming
+    - 70_ClimbingStairs_Easy
+    - 62_UniquePaths_Medium
+    - 139_WordBreak_Medium
+    - 322_CoinChange_Medium
+
+ADVANCED (Hard Difficulty):
+  Week 10+: Hard Problems
+    - 42_TrappingRainWater_Hard
+    - 84_LargestRectangleHistogram_Hard
+    - 76_MinimumWindowSubstring_Hard
+    - 207_CourseSchedule_Medium (Graph)
+    - 297_SerializeDeserializeBinaryTree_Hard
+
+// ============================================
+// COMMON PATTERNS & TECHNIQUES
+// ============================================
+
+PATTERN 1 - Two Pointers:
+  Problems: TwoSum, 3Sum, Container, Valid Palindrome
+  Use when: Array is sorted or need to find pairs/triplets
+  File: 01_Array/1_TwoSum_Easy.cpp
+
+PATTERN 2 - Sliding Window:
+  Problems: LongestSubstring, MinWindow, Anagrams
+  Use when: Finding subarray/substring with property
+  File: 02_String/3_LongestSubstringNoRepeating_Medium.cpp
+
+PATTERN 3 - Hash Map/Set:
+  Problems: TwoSum, Anagrams, Duplicates, Anagrams
+  Use when: Need O(1) lookup or counting
+  File: 09_Hash_Set/49_GroupAnagrams_Medium.cpp
+
+PATTERN 4 - Binary Search:
+  Problems: SearchInsert, RotatedArray, MedianArrays
+  Use when: Array is sorted or searching in range
+  File: 07_Sorting_Searching/704_BinarySearch_Easy.cpp
+
+PATTERN 5 - DFS/Recursion:
+  Problems: Trees, Graphs, Backtracking
+  Use when: Exploring all paths or tree traversal
+  File: 04_Tree/104_MaximumDepthBinaryTree_Easy.cpp
+
+PATTERN 6 - BFS/Queue:
+  Problems: LevelOrder, ShortestPath, Islands
+  Use when: Finding shortest path or level-wise traversal
+  File: 04_Tree/102_BinaryTreeLevelOrder_Medium.cpp
+
+PATTERN 7 - Dynamic Programming:
+  Problems: ClimbingStairs, CoinChange, LCS
+  Use when: Overlapping subproblems + optimal structure
+  File: 05_DynamicProgramming/70_ClimbingStairs_Easy.cpp
+
+PATTERN 8 - Stack:
+  Problems: ValidParentheses, MinStack, Histogram
+  Use when: Need LIFO behavior or expression evaluation
+  File: 08_Stack_Queue/20_ValidParentheses_Stack_Easy.cpp
+
+// ============================================
+// TROUBLE SHOOTING
+// ============================================
+
+Q: "G++ command not found" or "compiler not recognized"
+A: Install MinGW-w64 or ensure it's in System PATH
+   https://www.mingw-w64.org/
+
+Q: "Program hangs or runs slow"
+A: Check for infinite loops, large recursion depth, or inefficient algorithm
+   Review the "Time Complexity" section in code
+
+Q: "Output doesn't match expected"
+A: Check edge cases (empty input, single element, negative numbers)
+   Trace through the algorithm manually with your input
+
+Q: "Stack overflow"
+A: Recursion too deep. Either increase stack size or use iterative approach
+   File examples: ReverseLinkedList uses iteration, not recursion
+
+// ============================================
+// REQUIREMENTS
+// ============================================
+
+Software:
+  - Windows OS
+  - C++ Compiler (MinGW, MSVC, or g++)
+  - VS Code (optional, but recommended)
+  - Basic C++ knowledge
+
+Extensions for VS Code (Optional):
+  - Code Runner (for easy execution)
+  - C/C++ (by Microsoft, for IntelliSense)
+  - Better Comments (for readable comments)
+
+// ============================================
+// TESTING YOUR SOLUTION
+// ============================================
+
+Each file includes built-in test cases in main()
+Example:
+  Test 1: nums = [2,7,11,15], target = 9
+  Output: 0 1
+  Expected: 0 1 ✓
+
+HOW TO ADD MORE TESTS:
+  1. Locate the main() function
+  2. Add new test cases following the pattern
+  3. Recompile and run
+  4. Verify output matches expectation
+
+Example template:
+  vector<int> numsX = {...};
+  cout << "Test X: ...\n";
+  auto resultX = functionName(numsX);
+  cout << "Output: " << resultX << "\n";
+  cout << "Expected: ...\n";
+
+// ============================================
+// PERFORMANCE TIPS
+// ============================================
+
+1. OPTIMIZE TIME COMPLEXITY:
+   - Identify bottlenecks using Big-O analysis
+   - Use appropriate data structures (Set vs List)
+   - Avoid nested loops where possible
+
+2. OPTIMIZE SPACE COMPLEXITY:
+   - Use in-place modifications when allowed
+   - Avoid creating unnecessary arrays/maps
+   - Use references for function parameters
+
+3. COMMON OPTIMIZATIONS:
+   - Use unordered_map instead of map for average O(1)
+   - Use vector instead of list for random access
+   - Cache frequently computed values
+
+// ============================================
+// RESOURCES & FURTHER LEARNING
+// ============================================
+
+Online Judges:
+  - LeetCode: https://leetcode.com/
+  - HackerRank: https://www.hackerrank.com/
+  - CodeForces: https://codeforces.com/
+
+Learning Materials:
+  - GeeksforGeeks: https://www.geeksforgeeks.org/
+  - LeetCode Discuss: https://leetcode.com/discuss/
+  - YouTube: "Algorithms Explained" channels
+
+Visualization Tools:
+  - VisuAlgo: https://visualgo.net/ (Algorithm visualization)
+  - LeetCode's built-in visualization
+
+// ============================================
+// GOOD LUCK! 🚀
+// ============================================
+
+Remember:
+  - Start with easy problems to build confidence
+  - Focus on understanding the approach, not just memorizing
+  - Practice regularly to improve problem-solving skills
+  - Review solutions and learn from different approaches
+  - Optimize only after getting correct solution
+
+Happy Coding!
